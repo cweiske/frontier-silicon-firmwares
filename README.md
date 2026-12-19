@@ -25,7 +25,7 @@ Blog post: https://cweiske.de/tagebuch/frontier-firmware-dl.htm
 - `FS2026-0200-0059`: Muvid IR 615
 - `FS2026-0200-0097`: Hama IR100
 - `FS2026-0200-0143`: Noxon iRadio 300
-- `FS2026-0200-0201`: Audioblock CVR100+
+- `FS2026-0200-0201`: Audioblock CVR100+ [2014]
 - `FS2026-0200-0233`: Sansui WLD700L mini-hifi
 - `FS2026-0200-0273`: Peaq PDR300
 - `FS2026-0200-0328`: Sangean DDR-62
