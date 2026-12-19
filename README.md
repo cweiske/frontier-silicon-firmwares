@@ -12,6 +12,7 @@ Blog post: https://cweiske.de/tagebuch/frontier-firmware-dl.htm
 - Frontier Smart api + tools: https://github.com/MatrixEditor/fsapi-tools
 - Radio API documentation: https://github.com/flammy/fsapi/blob/master/FSAPI.md
 - Alternative radio server API implementation: https://github.com/KIMB-technologies/Radio-API
+- Another radio server API implementation: https://github.com/kimbtech/WiFi-RadioAPI
 - (WIP) Emulator for Frontier Smart FS2026 devices: https://github.com/fs-radio-homebrew/metaemu
 
 
