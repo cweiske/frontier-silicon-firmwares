@@ -24,7 +24,7 @@ Blog post: https://cweiske.de/tagebuch/frontier-firmware-dl.htm
 - `FS2026-0200-0059`: Muvid IR 615
 - `FS2026-0200-0097`: Hama IR100
 - `FS2026-0200-0143`: Noxon iRadio 300
-- `FS2026-0200-0201`: Block CVR100
+- `FS2026-0200-0201`: Audioblock CVR100+
 - `FS2026-0200-0233`: Sansui WLD700L mini-hifi
 - `FS2026-0200-0273`: Peaq PDR300
 - `FS2026-0200-0328`: Sangean DDR-62
@@ -83,6 +83,7 @@ Blog post: https://cweiske.de/tagebuch/frontier-firmware-dl.htm
 - `FS2026-0500-0277`: Medion P85111 (MD 87295) [2015]
 - `FS2026-0500-0285`: Noxon dRadio 110
 - `FS2026-0500-0286`: Technisat DigitRadio 580
+- `FS2026-0500-0290`: Audioblock SB-100 [2016] ([manual](https://www.audioblock.de/media/23/ba/6e/1598354929/BDA-SB-100_WEB.pdf))
 - `FS2026-0500-0298`: Evoke F3
 - `FS2026-0500-0308`: Pure Evoke C-F6
 - `FS2026-0500-0309`: Technisat DigitRadio 600
@@ -99,6 +100,7 @@ Blog post: https://cweiske.de/tagebuch/frontier-firmware-dl.htm
 - `FS2026-0500-0439`: Technisat Technisound MR2
 - `FS2026-0500-0442`: Auna Connect CD
 - `FS2026-0500-0445`: Technisat DigitRadio 140
+- `FS2026-0500-0448`: Audioblock CR-10 [2018] ([manual](https://www.audioblock.de/media/67/29/fa/1598354920/BDA_CR-10_ENG_DEU_06_2018_WEB.pdf))
 - `FS2026-0500-0452`: ALDI LIFE IWR 271
 - `FS2026-0500-0461`: NUMAN One 2.1
 - `FS2026-0500-0477`: Medion P85105 (MD 87505)
