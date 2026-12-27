@@ -116,6 +116,7 @@ Blog post: https://cweiske.de/tagebuch/frontier-firmware-dl.htm
 - `FS2026-0500-0524`: Hama IR360MBT
 - `FS2026-0500-0528`: Hama IR350
 - `FS2026-0500-0549`: Medion MD 87805
+- `FS2026-0500-0553`: Numan Unison
 - `FS2026-0500-0577`: Medion MD 87990
 - `FS2026-0500-0588`: Auna Worldwide ST (10031866)
 - `FS2026-0500-0601`: Medion P85111 (MD 87295) [2017]
