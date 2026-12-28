@@ -39,7 +39,7 @@ Blog post: https://cweiske.de/tagebuch/frontier-firmware-dl.htm
 - `FS2026-0500-0034`: TechniSat DigitRadio 450
 - `FS2026-0500-0037`: Roberts iStream Revival 2
 - `FS2026-0500-0039`: Revo Super Connect
-- `FS2026-0500-0041`: Roberts Stream 93i
+- `FS2026-0500-0041-RD93i`: Roberts Stream 93i
 - `FS2026-0500-0047`: Medion Life E85006 (MD 86185)
 - `FS2026-0500-0050`: Medion Life P85040 (MD 86988)
 - `FS2026-0500-0052`: Argon Audio iNet3+
@@ -81,7 +81,7 @@ Blog post: https://cweiske.de/tagebuch/frontier-firmware-dl.htm
 - `FS2026-0500-0259`: Silvercrest SMRS30A1
 - `FS2026-0500-0260`: Silvercrest SMRS35A1
 - `FS2026-0500-0265`: Silvercrest SIRD 14C1
-- `FS2026-0500-0267`: Roberts R100
+- `FS2026-0500-0267-R100`: Roberts R100
 - `FS2026-0500-0277`: Medion P85111 (MD 87295) [2015]
 - `FS2026-0500-0285`: Noxon dRadio 110
 - `FS2026-0500-0286`: Technisat DigitRadio 580
@@ -92,7 +92,7 @@ Blog post: https://cweiske.de/tagebuch/frontier-firmware-dl.htm
 - `FS2026-0500-0310`: Hama HiFi Tuner DIT2010
 - `FS2026-0500-0328`: Blaupunkt IRD 30
 - `FS2026-0500-0340`: Hama DIR3120 oLED [2016]
-- `FS2026-0500-0364`: Roberts RS1
+- `FS2026-0500-0364-RS1`: Roberts RS1
 - `FS2026-0500-0373`: Hama DIR3100
 - `FS2026-0500-0379`: Medion P85105 (MD 87505) [2016]
 - `FS2026-0500-0388`: Silvercrest SIRD 14C2
@@ -118,6 +118,7 @@ Blog post: https://cweiske.de/tagebuch/frontier-firmware-dl.htm
 - `FS2026-0500-0549`: Medion MD 87805
 - `FS2026-0500-0553`: Numan Unison
 - `FS2026-0500-0577`: Medion MD 87990
+- `FS2026-0500-0054_NUMAN_ONE`: NUMAN One ????
 - `FS2026-0500-0588`: Auna Worldwide ST (10031866)
 - `FS2026-0500-0601`: Medion P85111 (MD 87295) [2017]
 - `FS2026-0500-0605`: HAMA DIR3500MCBT
@@ -436,6 +437,11 @@ Suffix `1RC9`, `1B18` or `1A59`:
   `B` beta. Single cases with other letters have been seen.
 - 1-2 digits: Probably the build number
 
+Few have a model tag after the radio model number:
+```
+ir-mmi-FS2026-0500-0267-R100_V2.11.12c.EX67897-V1.13
+ir-mmi-FS2026-0500-0054_NUMAN_ONE_V2.6.20c5.EX62274-2B15
+```
 
 
 ### FS2026

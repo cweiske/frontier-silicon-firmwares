@@ -29,15 +29,23 @@ class DeviceInfo
     /* "0312" */
     public string $model;
 
+    /* seldom used. optional: "-RD93i", "_NUMAN_ONE" */
+    public ?string $modelTag = null;
+
     public function __toString(): string
     {
-        return implode(
+        $modelString = implode(
             '-',
             [
                 $this->radiotype, $this->ui,
                 $this->module, $this->subModule, $this->model
             ]
         );
+        if ($this->modelTag !== null) {
+            $modelString .= $this->modelTag;
+        }
+
+        return $modelString;
     }
 }
 
@@ -206,11 +214,11 @@ function findVersion(DeviceInfo $deviceInfo)
         return null;
     }
 
-    $parts = explode('_', $last, 2);
+    $parts = explode('_V', $last, 2);
     if (!isset($parts[1])) {
         error("Invalid known version:\n" . $last);
     }
-    return $parts[1];
+    return 'V' . $parts[1];
 }
 
 function handleCliArgs()
@@ -244,7 +252,7 @@ function handleCliArgs()
         exit(1);
     }
 
-    $custParts = explode('-', $customization);
+    $custParts = explode('-', $customization, 5);
     if (count($custParts) === 3) {
         //find radio type + UI type in known versions
         $typeAndUi = findRadioTypeAndUi($customization);
@@ -266,6 +274,10 @@ function handleCliArgs()
     $deviceInfo->module    = $custParts[2];
     $deviceInfo->subModule = $custParts[3];
     $deviceInfo->model     = $custParts[4];
+    if (strlen($custParts[4]) > 4) {
+        $deviceInfo->model    = substr($custParts[4], 0, 4);
+        $deviceInfo->modelTag = substr($custParts[4], 4);
+    }
 
     if (!str_starts_with($deviceInfo->module, 'FS')) {
         fwrite(STDERR, "Customization misses 'FS' part\n");
