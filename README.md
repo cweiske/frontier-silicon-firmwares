@@ -428,6 +428,7 @@ Radio type prefix `ir`, `dab`, `ns`:
 User interface:
 - `mmi`: Stock Frontier Smart user interface
 - `cui`: Customized UI (branded) UI
+- `fsccp`: ?
 
 Suffix `1RC9`, `1B18` or `1A59`:
 - 1/2/3/4: Maybe a series. Many are at `1`, some jump from `1` to `2`

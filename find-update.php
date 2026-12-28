@@ -12,22 +12,50 @@
  * Radio ID + version:
  * ./find-update.php FS2026-0500-0612 2.12.21c.EX70178-1A27
  */
+class DeviceInfo
+{
+    /* ir, dab, ns, ser */
+    public string $radiotype;
 
-list($module, $subModule, $device, $version) = handleCliArgs();
+    /* mmi, cui */
+    public string $ui;
+
+    /* "FS2340" */
+    public string $module;
+
+    /* "0500" */
+    public string $subModule;
+
+    /* "0312" */
+    public string $model;
+
+    public function __toString(): string
+    {
+        return implode(
+            '-',
+            [
+                $this->radiotype, $this->ui,
+                $this->module, $this->subModule, $this->model
+            ]
+        );
+    }
+}
+
+list($deviceInfo, $version) = handleCliArgs();
 if ($version === null) {
     error('No known version for this radio in known-versions.txt');
 }
 
 echo sprintf(
-    "Device: %s-%s-%s version %s\n\n",
-    $module, $subModule, $device, $version
+    "Device: %s version %s\n\n",
+    (string) $deviceInfo, $version
 );
 
-$downloadUrl = getVersionDownloadUrl($module, $subModule, $device, $version);
+$downloadUrl = getVersionDownloadUrl($deviceInfo, $version);
 echo "Current version download URL:\n"
     . $downloadUrl . "\n\n";
 
-$updateInfoUrl = getUpdateInfoUrl($module, $subModule, $device, $version);
+$updateInfoUrl = getUpdateInfoUrl($deviceInfo, $version);
 echo "Update info URL:\n" . $updateInfoUrl . "\n\n";
 
 $updateDownloadUrl = getUpdateDownloadUrl($updateInfoUrl);
@@ -86,62 +114,85 @@ function getUpdateDownloadUrl($updateInfoUrl)
 }
 
 /**
- * @param $module    "FS2026"
- * @param $subModule "0500", "0000"
- * @param $device    "0061"
  * @param $version   "V4.5.11.0d97db-1A21"
  */
-function getUpdateInfoUrl($module, $subModule, $device, $version)
+function getUpdateInfoUrl(DeviceInfo $deviceInfo, $version)
 {
-    if ($module == 'FS2026' && $subModule == '0500') {
+    if ($deviceInfo->module == 'FS2026' && $deviceInfo->subModule == '0500') {
         return 'https://update.wifiradiofrontier.com/FindUpdate.aspx'
             . '?mac=0022616C4223'
-            . '&customisation=ir-mmi-' . $module . '-' . $subModule . '-' . $device
+            . '&customisation=' . (string) $deviceInfo
             . '&version=' . urlencode($version);
 
-    } elseif ($module == 'FS2340' && $subModule == '0000') {
+    } elseif ($deviceInfo->module == 'FS2340' && $deviceInfo->subModule == '0000') {
         return 'https://update.wifiradiofrontier.com/sr/FindUpdate.aspx'
             . '?mac=0022616C4223'
-            . '&customisation=ir-cui-' . $module . '-' . $subModule . '-' . $device
+            . '&customisation=' . (string) $deviceInfo
             . '&version=' . urlencode($version);
     }
 
-    error('Download script cannot handle that device: ' . $module . '-' . $subModule);
+    error(
+        'Download script cannot handle that device: '
+            . $deviceInfo->module . '-' . $deviceInfo->subModule
+    );
 }
 
 /**
- * @param $module    "FS2026"
- * @param $subModule "0500", "0000"
- * @param $device    "0061"
  * @param $version   "V4.5.11.0d97db-1A21"
  */
-function getVersionDownloadUrl($module, $subModule, $device, $version)
+function getVersionDownloadUrl(DeviceInfo $deviceInfo, $version)
 {
     $versionNoV = ltrim($version, 'V');
 
-    if ($module == 'FS2026' && $subModule == '0500') {
+    if ($deviceInfo->module == 'FS2026' && $deviceInfo->subModule == '0500') {
         return 'http://update.wifiradiofrontier.com/Update.aspx'
             . '?f='
             . '/updates'
-            . '/ir-mmi-FS2026-0500-' . $device . '.' . $versionNoV . '.isu.bin';
+            . '/' . $deviceInfo . '.' . $versionNoV . '.isu.bin';
 
-    } elseif ($module == 'FS2340' && $subModule == '0000') {
+    } elseif ($deviceInfo->module == 'FS2340' && $deviceInfo->subModule == '0000') {
         return 'http://update.wifiradiofrontier.com/sr/Update.aspx'
             . '?f='
             . '/srupdates'
-            . '/ir-cui-FS2340-0000-' . $device
-            . '/ir-cui-FS2340-0000-' . $device . '_' . $version . '.isu.bin';
+            . '/' . (string) $deviceInfo
+            . '/' . (string) $deviceInfo . '_' . $version . '.isu.bin';
     }
 
-    error('Download script cannot handle that device: ' . $module . '-' . $subModule);
+    error(
+        'Download script cannot handle that device: '
+            . $deviceInfo->module . '-' . $deviceInfo->subModule
+    );
+}
+
+/**
+ * @param string $customization "FS2340-0000-0321"
+ *
+ * @return ['ir', 'mmi']
+ */
+function findRadioTypeAndUi(string $customization): ?array
+{
+    $lines = file(__DIR__ . '/known-versions.txt', FILE_IGNORE_NEW_LINES);
+    $last = null;
+    foreach ($lines as $line) {
+        if (strpos($line, $customization) !== false) {
+            $last = $line;
+            break;
+        }
+    }
+    if ($last === null) {
+        return null;
+    }
+
+    $parts = explode('-', $last, 3);
+    return [$parts[0], $parts[1]];
 }
 
 /**
  * @return "V4.5.6.9526d3-2A1"
  */
-function findVersion($module, $subModule, $device)
+function findVersion(DeviceInfo $deviceInfo)
 {
-    $needle = $module . '-' . $subModule . '-' . $device;
+    $needle = (string) $deviceInfo;
 
     $lines = array_reverse(file(__DIR__ . '/known-versions.txt', FILE_IGNORE_NEW_LINES));
     $last = null;
@@ -193,30 +244,39 @@ function handleCliArgs()
         exit(1);
     }
 
-    $module = $subModule = $device = null;
     $custParts = explode('-', $customization);
-    foreach ($custParts as $num => $val) {
-        if (substr($val, 0, 2) == 'FS') {
-            $module = $val;
-            $subModule = $custParts[$num + 1] ?? null;
-            $device    = $custParts[$num + 2] ?? null;
-            break;
+    if (count($custParts) === 3) {
+        //find radio type + UI type in known versions
+        $typeAndUi = findRadioTypeAndUi($customization);
+        if ($typeAndUi === null) {
+            fwrite(STDERR, "Cannot find known version to determine radio type + ui\n");
+            exit(1);
         }
+        array_unshift($custParts, $typeAndUi[1]);
+        array_unshift($custParts, $typeAndUi[0]);
     }
-    if ($module === null) {
-        fwrite(STDERR, "Customization misses 'FS' part\n");
-        exit(1);
-    }
-    if ($subModule === null || $device === null) {
+    if (count($custParts) !== 5) {
         fwrite(STDERR, "Customization incomplete\n");
         exit(1);
     }
 
-    if ($version === null) {
-        $version = findVersion($module, $subModule, $device);
+    $deviceInfo = new DeviceInfo();
+    $deviceInfo->radiotype = $custParts[0];
+    $deviceInfo->ui        = $custParts[1];
+    $deviceInfo->module    = $custParts[2];
+    $deviceInfo->subModule = $custParts[3];
+    $deviceInfo->model     = $custParts[4];
+
+    if (!str_starts_with($deviceInfo->module, 'FS')) {
+        fwrite(STDERR, "Customization misses 'FS' part\n");
+        exit(1);
     }
 
-    return [$module, $subModule, $device, $version];
+    if ($version === null) {
+        $version = findVersion($deviceInfo);
+    }
+
+    return [$deviceInfo, $version];
 }
 
 function error($msg)
