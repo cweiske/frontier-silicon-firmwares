@@ -61,15 +61,15 @@ Blog post: https://cweiske.de/tagebuch/frontier-firmware-dl.htm
 - `FS2026-0500-0084`: Hama IR110
 - `FS2026-0500-0092`: Grundig Cosmopolit 4
 - `FS2026-0500-0093`: ????
-- `FS2026-0500-0094`: Ruack R2 Mk3
+- `FS2026-0500-0094`: Ruark R2 Mk3
 - `FS2026-0500-0095`: Dual Radiostation IR 6S
 - `FS2026-0500-0097`: Medion Life P85035
-- `FS2026-0500-0099`: ????
+- `FS2026-0500-0099`: Medion MD 86955 / MD 86988
 - `FS2026-0500-0100`: ????
 - `FS2026-0500-0104`: Hama IR320
 - `FS2026-0500-0106`: Silvercrest SIRD 14A2
 - `FS2026-0500-0115`: Hama HiFi Tuner DIT2000
-- `FS2026-0500-0125`: ????
+- `FS2026-0500-0125`: Noxon Nova S
 - `FS2026-0500-0127`: Noxon Nova M
 - `FS2026-0500-0136`: Noxon A550+
 - `FS2026-0500-0138`: Sangean WFR-28
@@ -127,16 +127,16 @@ Blog post: https://cweiske.de/tagebuch/frontier-firmware-dl.htm
 - `FS2026-0500-0452`: ALDI LIFE IWR 271
 - `FS2026-0500-0461`: NUMAN One 2.1
 - `FS2026-0500-0462`: ????
-- `FS2026-0500-0474`: ????
+- `FS2026-0500-0474`: Ruark R2
 - `FS2026-0500-0477`: Medion P85105 (MD 87505)
 - `FS2026-0500-0485`: Silvercrest SMRS30A1
 - `FS2026-0500-0487`: Silvercrest SMRS18A1
 - `FS2026-0500-0489`: Como Audio AMICO
 - `FS2026-0500-0496`: LeMega3+
 - `FS2026-0500-0499`: Albrecht DR 890 CD Internetradio
-- `FS2026-0500-0513`: ????
+- `FS2026-0500-0513`: Ruark R7 Mk3
 - `FS2026-0500-0517`: Silvercrest SIRD 14 C3
-- `FS2026-0500-0521`: ????
+- `FS2026-0500-0521`: Hama IR120 (?)
 - `FS2026-0500-0522`: Hama DIR3100MS
 - `FS2026-0500-0524`: Hama IR360MBT
 - `FS2026-0500-0528`: Hama IR350
