@@ -193,12 +193,12 @@ Blog post: https://cweiske.de/tagebuch/frontier-firmware-dl.htm
 
 ### FS2340 Venice X
 - `FS2340-0000-0006`: Grundig DKR 3000
-- `FS2340-0000-0010`: ????
+- `FS2340-0000-0010`: Hama DIR3020BT
 - `FS2340-0000-0013`: Grundig CMS 5000 [2021]
 - `FS2340-0000-0024`: Philips TAPR802
 - `FS2340-0000-0025`: Hama DIT2006BT
 - `FS2340-0000-0026`: ????
-- `FS2340-0000-0053`: ????
+- `FS2340-0000-0053`: Hama DIR45BT
 - `FS2340-0000-0056`: Technisat Viola 2 C IR [2020]
 - `FS2340-0000-0061`: Blaupunkt Napoli (IRD 400)
 - `FS2340-0000-0081`: ????
@@ -213,11 +213,11 @@ Blog post: https://cweiske.de/tagebuch/frontier-firmware-dl.htm
 - `FS2340-0000-0127`: Medion Life P85003 (MD 85008)
 - `FS2340-0000-0129`: Hama DIR150BT
 - `FS2340-0000-0134`: Philips TAM6805/10
-- `FS2340-0000-0141`: ????
+- `FS2340-0000-0141`: Hama DIT2105SBTX
 - `FS2340-0000-0142`: Grundig DSB 980 [2020]
 - `FS2340-0000-0146`: Grundig DTR 6000 X [2020]
 - `FS2340-0000-0147`: Grundig DTR 5000 X (GIR1120) [2020-03]
-- `FS2340-0000-0152`: ????
+- `FS2340-0000-0152`: Hama DIR3510SCBTX
 - `FS2340-0000-0153`: ????
 - `FS2340-0000-0158`: Karcher DAB 7000i
 - `FS2340-0000-0164`: Pure Elan Connect
@@ -232,7 +232,7 @@ Blog post: https://cweiske.de/tagebuch/frontier-firmware-dl.htm
 - `FS2340-0000-0275`: Majority Homerton 2
 - `FS2340-0000-0286`: JVC RA-E981B [2021]
 - `FS2340-0000-0293`: Auna iTurner CD [2022]
-- `FS2340-0000-0296`: ????
+- `FS2340-0000-0296`: Hama DIR355BT
 - `FS2340-0000-0301`: Hama DIR3300SBT
 - `FS2340-0000-0303`: Teufel Radio 3sixty [2020, color display]
 - `FS2340-0000-0317`: Digitradio 143 V3 without LAN
