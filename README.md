@@ -541,6 +541,12 @@ or alternatively:
 https://nuv-isu-cdn.azureedge.net/srupdates/srupdates/<CUSTOMIZATION>/<CUSTOMIZATION>_V<VERSION>.isu.bin
 ```
 
+At least `FS-2340-0000-0322` itself tries this path:
+```
+https://srupdate.wifiradio-frontier.com/sr/findupdate/
+```
+with unknown authorization headers.
+
 
 ### FS5332
 
