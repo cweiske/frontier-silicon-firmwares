@@ -486,8 +486,10 @@ Run `update.py` to automatically check for updates of existing firmware files.
 It seems that Frontier Silicon changed download URI and firmware format for FS2340 devices.
 
 Another difference is that the firmware is encrypted.
-After the `enco` line some unknown binary content is following.
-Most likely the key to decrypt the firmware is placed inside the device during production.
+The firmware has an `enco` line that is followed by deflate-compressed content
+(RFC 1951), with some modifications.
+Details in https://github.com/cweiske/frontier-silicon-firmwares/issues/98
+
 
 
 #### FS2340: Update check
