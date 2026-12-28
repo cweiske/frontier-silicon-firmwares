@@ -547,7 +547,8 @@ At least `FS-2340-0000-0322` itself tries this path:
 ```
 https://srupdate.wifiradio-frontier.com/sr/findupdate/
 ```
-with unknown authorization headers.
+with an `Authorization` header that is described in
+https://github.com/kimbtech/WiFi-RadioAPI/issues/1
 
 
 ### FS5332
