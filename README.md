@@ -537,7 +537,7 @@ It seems that Frontier Silicon changed download URI and firmware format for FS23
 Another difference is that the firmware is encrypted.
 The firmware has an `enco` line that is followed by deflate-compressed content
 (RFC 1951), with some modifications.
-Details in https://github.com/cweiske/frontier-silicon-firmwares/issues/98
+See `scripts/extract-fs2340.php`.
 
 
 
