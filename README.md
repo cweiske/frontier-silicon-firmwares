@@ -196,6 +196,7 @@ Blog post: https://cweiske.de/tagebuch/frontier-firmware-dl.htm
 - `FS2340-0000-0317`: Digitradio 143 V3 without LAN
 - `FS2340-0000-0318`: Albrecht DR 895 CD
 - `FS2340-0000-0321`: Argon Audio Radio 2i MK2
+- `FS2340-0000-0322`: Argon Audio Radio 3i (iNet)
 - `FS2340-0000-0329`: Sonoro STREAM SO-411, Firmware v4.x [2022] ([manual](https://sonoro.canto.de/direct/document/rleg9u4tfh73h55i112tr8em0o/gFYfNJoe-cac9YbB0gpxAW8gckw/original?content-type=application%2Fpdf&name=STREAM_SO-411_Operating_Manual_R22-01_R06_interaktiv.pdf))
 - `FS2340-0000-0344`: Technisat VIOLA 710 CD IR
 - `FS2340-0000-0358`: John Lewis Cello
