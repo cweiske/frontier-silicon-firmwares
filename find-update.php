@@ -145,13 +145,13 @@ function getVersionDownloadUrl(DeviceInfo $deviceInfo, $version)
     $versionNoV = ltrim($version, 'V');
 
     if ($deviceInfo->module == 'FS2026' && $deviceInfo->subModule == '0500') {
-        return 'http://update.wifiradiofrontier.com/Update.aspx'
+        return 'https://update.wifiradiofrontier.com/Update.aspx'
             . '?f='
             . '/updates'
             . '/' . $deviceInfo . '.' . $versionNoV . '.isu.bin';
 
     } elseif ($deviceInfo->module == 'FS2340' && $deviceInfo->subModule == '0000') {
-        return 'http://update.wifiradiofrontier.com/sr/Update.aspx'
+        return 'https://update.wifiradiofrontier.com/sr/Update.aspx'
             . '?f='
             . '/srupdates'
             . '/' . (string) $deviceInfo
