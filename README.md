@@ -24,10 +24,15 @@ Blog post: https://cweiske.de/tagebuch/frontier-firmware-dl.htm
 - `FS2026-0200-0048`: Roberts Stream 83i
 - `FS2026-0200-0052`: Revival iStream
 - `FS2026-0200-0059`: Muvid IR 615
+- `FS2026-0200-0081`: ????
 - `FS2026-0200-0097`: Hama IR100
+- `FS2026-0200-0115`: ????
 - `FS2026-0200-0143`: Noxon iRadio 300
+- `FS2026-0200-0149`: ????
+- `FS2026-0200-0153`: ????
 - `FS2026-0200-0201`: Audioblock CVR100+ [2014]
 - `FS2026-0200-0233`: Sansui WLD700L mini-hifi
+- `FS2026-0200-0253`: ????
 - `FS2026-0200-0273`: Peaq PDR300
 - `FS2026-0200-0328`: Sangean DDR-62
 - `FS2026-0200-0329`: Lenco IR-2002
@@ -37,6 +42,8 @@ Blog post: https://cweiske.de/tagebuch/frontier-firmware-dl.htm
 - `FS2026-0500-0020`: Renkforce IR-1600
 - `FS2026-0500-0027`: Medion Life P85023 (MD 86891)
 - `FS2026-0500-0034`: TechniSat DigitRadio 450
+- `FS2026-0500-0035`: ????
+- `FS2026-0500-0036`: ????
 - `FS2026-0500-0037`: Roberts iStream Revival 2
 - `FS2026-0500-0039`: Revo Super Connect
 - `FS2026-0500-0041-RD93i`: Roberts Stream 93i
@@ -53,12 +60,16 @@ Blog post: https://cweiske.de/tagebuch/frontier-firmware-dl.htm
 - `FS2026-0500-0082`: Sangean WFR-29C
 - `FS2026-0500-0084`: Hama IR110
 - `FS2026-0500-0092`: Grundig Cosmopolit 4
+- `FS2026-0500-0093`: ????
 - `FS2026-0500-0094`: Ruack R2 Mk3
 - `FS2026-0500-0095`: Dual Radiostation IR 6S
 - `FS2026-0500-0097`: Medion Life P85035
+- `FS2026-0500-0099`: ????
+- `FS2026-0500-0100`: ????
 - `FS2026-0500-0104`: Hama IR320
 - `FS2026-0500-0106`: Silvercrest SIRD 14A2
 - `FS2026-0500-0115`: Hama HiFi Tuner DIT2000
+- `FS2026-0500-0125`: ????
 - `FS2026-0500-0127`: Noxon Nova M
 - `FS2026-0500-0136`: Noxon A550+
 - `FS2026-0500-0138`: Sangean WFR-28
@@ -66,9 +77,13 @@ Blog post: https://cweiske.de/tagebuch/frontier-firmware-dl.htm
 - `FS2026-0500-0142`: Medion Life P85044 (MD87180)
 - `FS2026-0500-0144`: Roberts Stream 10
 - `FS2026-0500-0150`: SilverCrest SIRD 14
+- `FS2026-0500-0152`: ????
+- `FS2026-0500-0154`: ????
 - `FS2026-0500-0162`: Revo Pixis RX
 - `FS2026-0500-0178`: Philips AE800
+- `FS2026-0500-0186`: ????
 - `FS2026-0500-0191`: Digitradio 110IR7
+- `FS2026-0500-0203`: ????
 - `FS2026-0500-0212`: Auna Connect 150 (10028153, 10028154, 10030437) [2019] ([manual](https://www.bedienungsanleitung24.de/anleitung/1/7651/bedienanleitung-pdf))
 - `FS2026-0500-0213`: Tiny Audio M7+
 - `FS2026-0500-0214`: Denver IR100
@@ -80,19 +95,25 @@ Blog post: https://cweiske.de/tagebuch/frontier-firmware-dl.htm
 - `FS2026-0500-0246`: Roberts Radio SB1 Soundbar
 - `FS2026-0500-0259`: Silvercrest SMRS30A1
 - `FS2026-0500-0260`: Silvercrest SMRS35A1
+- `FS2026-0500-0261`: ????
 - `FS2026-0500-0265`: Silvercrest SIRD 14C1
 - `FS2026-0500-0267-R100`: Roberts R100
 - `FS2026-0500-0277`: Medion P85111 (MD 87295) [2015]
+- `FS2026-0500-0284`: ????
 - `FS2026-0500-0285`: Noxon dRadio 110
 - `FS2026-0500-0286`: Technisat DigitRadio 580
+- `FS2026-0500-0289`: ????
 - `FS2026-0500-0290`: Audioblock SB-100 [2016] ([manual](https://www.audioblock.de/media/23/ba/6e/1598354929/BDA-SB-100_WEB.pdf))
+- `FS2026-0500-0296`: ????
 - `FS2026-0500-0298`: Evoke F3
 - `FS2026-0500-0308`: Pure Evoke C-F6
 - `FS2026-0500-0309`: Technisat DigitRadio 600
 - `FS2026-0500-0310`: Hama HiFi Tuner DIT2010
 - `FS2026-0500-0328`: Blaupunkt IRD 30
+- `FS2026-0500-0338`: ????
 - `FS2026-0500-0340`: Hama DIR3120 oLED [2016]
 - `FS2026-0500-0364-RS1`: Roberts RS1
+- `FS2026-0500-0370`: ????
 - `FS2026-0500-0373`: Hama DIR3100
 - `FS2026-0500-0379`: Medion P85105 (MD 87505) [2016]
 - `FS2026-0500-0388`: Silvercrest SIRD 14C2
@@ -105,18 +126,23 @@ Blog post: https://cweiske.de/tagebuch/frontier-firmware-dl.htm
 - `FS2026-0500-0448`: Audioblock CR-10 [2018] ([manual](https://www.audioblock.de/media/67/29/fa/1598354920/BDA_CR-10_ENG_DEU_06_2018_WEB.pdf))
 - `FS2026-0500-0452`: ALDI LIFE IWR 271
 - `FS2026-0500-0461`: NUMAN One 2.1
+- `FS2026-0500-0462`: ????
+- `FS2026-0500-0474`: ????
 - `FS2026-0500-0477`: Medion P85105 (MD 87505)
 - `FS2026-0500-0485`: Silvercrest SMRS30A1
 - `FS2026-0500-0487`: Silvercrest SMRS18A1
 - `FS2026-0500-0489`: Como Audio AMICO
 - `FS2026-0500-0496`: LeMega3+
 - `FS2026-0500-0499`: Albrecht DR 890 CD Internetradio
+- `FS2026-0500-0513`: ????
 - `FS2026-0500-0517`: Silvercrest SIRD 14 C3
+- `FS2026-0500-0521`: ????
 - `FS2026-0500-0522`: Hama DIR3100MS
 - `FS2026-0500-0524`: Hama IR360MBT
 - `FS2026-0500-0528`: Hama IR350
 - `FS2026-0500-0549`: Medion MD 87805
 - `FS2026-0500-0553`: Numan Unison
+- `FS2026-0500-0563`: ????
 - `FS2026-0500-0577`: Medion MD 87990
 - `FS2026-0500-0054_NUMAN_ONE`: NUMAN One ????
 - `FS2026-0500-0588`: Auna Worldwide ST (10031866)
@@ -126,6 +152,8 @@ Blog post: https://cweiske.de/tagebuch/frontier-firmware-dl.htm
 - `FS2026-0500-0630`: Auna Harvard
 - `FS2026-0500-0631`: VR-Radio ZX-1680-675
 - `FS2026-0500-0643`: Ruark Audio MRx
+- `FS2026-0500-0650`: ????
+- `FS2026-0500-0651`: ????
 - `FS2026-0500-0653`: Technisat 120IR
 - `FS2026-0500-0659`: Sonoro STREAM SO-410, Firmware v2.x [2018] ([manual](https://sonoro.com/wp-content/uploads/2022/09/STREAM_SO-410_Operating_Manual_R1.7_6_languages_Rev1.6.pdf))
 - `FS2026-0500-0682`: Revo SuperCD
@@ -134,11 +162,13 @@ Blog post: https://cweiske.de/tagebuch/frontier-firmware-dl.htm
 - `FS2026-0500-0710`: Medion MD 87805
 - `FS2026-0500-0723`: HAMA DIR3605MSBT
 - `FS2026-0500-0724`: HAMA DIR3505MSCBT [2019]
+- `FS2026-0500-0748`: ????
 - `FS2026-0500-0749`: LeMega M3i
 - `FS2026-0500-0770`: PEAQ PDR261BT-B [2019]
 - `FS2026-0500-0772`: Technisat DigitRadio 630
 - `FS2026-0500-0783`: Teufel Radio 3sixty [2020?]
 - `FS2026-0500-0789`: Sonoro Stream S0-410 [2020]
+- `FS2026-0500-0793`: ????
 - `FS2026-0500-0795`: Sonoro Prestige
 - `FS2026-0500-0802`: Technisat DigitRadio 631
 - `FS2026-0500-0805`: Medion P85289 (MD 88289)
@@ -163,28 +193,38 @@ Blog post: https://cweiske.de/tagebuch/frontier-firmware-dl.htm
 
 ### FS2340 Venice X
 - `FS2340-0000-0006`: Grundig DKR 3000
+- `FS2340-0000-0010`: ????
 - `FS2340-0000-0013`: Grundig CMS 5000 [2021]
 - `FS2340-0000-0024`: Philips TAPR802
 - `FS2340-0000-0025`: Hama DIT2006BT
+- `FS2340-0000-0026`: ????
+- `FS2340-0000-0053`: ????
 - `FS2340-0000-0056`: Technisat Viola 2 C IR [2020]
 - `FS2340-0000-0061`: Blaupunkt Napoli (IRD 400)
+- `FS2340-0000-0081`: ????
 - `FS2340-0000-0082`: KENWOOD CR-ST100S-W [2021]
 - `FS2340-0000-0087`: Grundig DTR7000
 - `FS2340-0000-0093`: Philips TAR8805 [2020]
 - `FS2340-0000-0095`: Technisat Digitradio 570 CD IR
 - `FS2340-0000-0106`: Hama DIR355BT
 - `FS2340-0000-0117`: Philips TAM8905 [2020]
+- `FS2340-0000-0119`: ????
+- `FS2340-0000-0120`: ????
 - `FS2340-0000-0127`: Medion Life P85003 (MD 85008)
 - `FS2340-0000-0129`: Hama DIR150BT
 - `FS2340-0000-0134`: Philips TAM6805/10
+- `FS2340-0000-0141`: ????
 - `FS2340-0000-0142`: Grundig DSB 980 [2020]
 - `FS2340-0000-0146`: Grundig DTR 6000 X [2020]
 - `FS2340-0000-0147`: Grundig DTR 5000 X (GIR1120) [2020-03]
+- `FS2340-0000-0152`: ????
+- `FS2340-0000-0153`: ????
 - `FS2340-0000-0158`: Karcher DAB 7000i
 - `FS2340-0000-0164`: Pure Elan Connect
 - `FS2340-0000-0170`: LeMega IR4
 - `FS2340-0000-0176`: Pinell Supersound 101
 - `FS2340-0000-0177`: Hama DIR3300SBT [2019]
+- `FS2340-0000-0180`: ????
 - `FS2340-0000-0194`: Kenwood M-7000S-B [2021]
 - `FS2340-0000-0195`: Kenwood M-9000S-B [2021]
 - `FS2340-0000-0230`: Auna Connect MKII (10037493, 10037494, 10037495) [2023] ([manual](https://res.cloudinary.com/chal-tec/image/upload/bbg/10037493/bda/10037493_BDA_DE-EN-ES-FR-IT.pdf))
@@ -192,6 +232,7 @@ Blog post: https://cweiske.de/tagebuch/frontier-firmware-dl.htm
 - `FS2340-0000-0275`: Majority Homerton 2
 - `FS2340-0000-0286`: JVC RA-E981B [2021]
 - `FS2340-0000-0293`: Auna iTurner CD [2022]
+- `FS2340-0000-0296`: ????
 - `FS2340-0000-0301`: Hama DIR3300SBT
 - `FS2340-0000-0303`: Teufel Radio 3sixty [2020, color display]
 - `FS2340-0000-0317`: Digitradio 143 V3 without LAN
@@ -228,6 +269,8 @@ Blog post: https://cweiske.de/tagebuch/frontier-firmware-dl.htm
 - `FS4444-0001-0128`: Panasonic RF-D10EG-W
 
 ### FS5332 Minuet
+- `FS5332-0000-0001`: ????
+- `FS5332-0000-0002`: ????
 - `FS5332-0000-0007`: JBL Playlist 150
 - `FS5332-0000-0016`: Cambridge Audio Yoyo (L) [2018]
 - `FS5332-0000-0024`: Blaupunkt MR 50 BK
