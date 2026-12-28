@@ -399,16 +399,51 @@ from the flash chip.
 The "merged" binary was then flashed onto the chip, and the radio worked again.
 
 
+
 ## Firmware information
+
+### Version names
+This all is speculation.
+
+```
+ir-mmi-FS2026-0500-0092_V2.6.19.EX57924-1RC9
+ir-cui-FS2340-0000-0061_V4.5.6. 9526d3 -2A1
+ir-cui-FS2340-0000-0061_V4.2.10.4ad838 -1B18
+|  |   |           |            |       |
+|  |   |           |            |       +- suffix
+|  |   |           |            +- commit hash
+|  |   |           |    +- version
+|  |   |           +- radio model
+|  |   +- chipset
+|  +- user interface?
++- radio type?
+```
+
+Radio type prefix `ir`, `dab`, `ns`:
+- `ir`: Internet Radio
+- `dab`: DAB+ radio
+- `ns`: ? (only FS5332)
+- `ser`: Serial interface?
+
+User interface:
+- `mmi`: Stock Frontier Smart user interface
+- `cui`: Customized UI (branded) UI
+
+Suffix `1RC9`, `1B18` or `1A59`:
+- 1/2/3/4: Maybe a series. Many are at `1`, some jump from `1` to `2`
+- A/RC/B/...: Maybe the stage: `A` for general release, `RC` release candidate,
+  `B` beta. Single cases with other letters have been seen.
+- 1-2 digits: Probably the build number
+
+
+
+### FS2026
 FS2026 firmware is LZO compressed.
-
-
-## FS2026 updates
 
 Known firmware versions are listed in ``known-versions.txt``.
 
 
-### FS2026 Update check
+#### FS2026 Update check
 Example URL:
 
 ```
@@ -435,17 +470,17 @@ Answer:
 ```
 
 
-### FS2026: Download URL
+#### FS2026: Download URL
 
 All parameters except `f` are optional
 http://update.wifiradiofrontier.com/Update.aspx?f=/updates/ir-mmi-FS2026-0500-0084.2.11.16.EX69632-2A10.isu.bin
 
 
-### FS2026: Update script
+#### FS2026: Update script
 Run `update.py` to automatically check for updates of existing firmware files.
 
 
-## FS2340
+### FS2340
 
 It seems that Frontier Silicon changed download URI and firmware format for FS2340 devices.
 
@@ -454,7 +489,7 @@ After the `enco` line some unknown binary content is following.
 Most likely the key to decrypt the firmware is placed inside the device during production.
 
 
-### FS2340: Update check
+#### FS2340: Update check
 New update URL:
 
 ```
@@ -480,7 +515,7 @@ and reply is
 </updates>
 ```
 
-### FS2340: Download URL
+#### FS2340: Download URL
 All parameters except `f` seem to be optional:
 
 ```
@@ -506,7 +541,9 @@ https://nuv-isu-cdn.azureedge.net/srupdates/srupdates/<CUSTOMIZATION>/<CUSTOMIZA
 ```
 
 
-#### FS5332: Download URL
+### FS5332
+
+##### FS5332: Download URL
 Example:
 ```
 https://nuv-isu-cdn.azureedge.net/nsupdates/nsupdates/ns-mmi-FS5332-0000-0082/ns-mmi-FS5332-0000-0082_1.7.8-18.ota.bin
