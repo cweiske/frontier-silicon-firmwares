@@ -155,7 +155,7 @@ function findVersion($module, $subModule, $device)
         return null;
     }
 
-    $parts = explode('_', $last);
+    $parts = explode('_', $last, 2);
     if (!isset($parts[1])) {
         error("Invalid known version:\n" . $last);
     }
