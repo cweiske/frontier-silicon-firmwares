@@ -14,6 +14,7 @@ Blog post: https://cweiske.de/tagebuch/frontier-firmware-dl.htm
 - Alternative radio server API implementation: https://github.com/KIMB-technologies/Radio-API
 - Another radio server API implementation: https://github.com/kimbtech/WiFi-RadioAPI
 - (WIP) Emulator for Frontier Smart FS2026 devices: https://github.com/fs-radio-homebrew/metaemu
+- (WIP) Fork of that emulator with support for FS2340 devices: https://github.com/maximevince/metaemu/tree/fs2340
 
 
 ## Known radios
