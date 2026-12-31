@@ -148,6 +148,7 @@ Blog post: https://cweiske.de/tagebuch/frontier-firmware-dl.htm
 - `FS2026-0500-0588`: Auna Worldwide ST (10031866)
 - `FS2026-0500-0601`: Medion P85111 (MD 87295) [2017]
 - `FS2026-0500-0605`: HAMA DIR3500MCBT
+- `FS2026-0500-0607`: Sangean Smartlink 9 DDR-66BT
 - `FS2026-0500-0612`: ALDI LIFE IWR 282
 - `FS2026-0500-0630`: Auna Harvard
 - `FS2026-0500-0631`: VR-Radio ZX-1680-675
